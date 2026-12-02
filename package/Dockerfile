@@ -8,7 +8,7 @@ FROM registry.suse.com/bci/bci-nano:16.0 AS base
 # the build (make) and by xx (file, flock, sed, grep) are installed from BCI
 # base.
 # Its SLE version must match the one AppCo Go is based on.
-FROM --platform=$BUILDPLATFORM registry.suse.com/bci/bci-base:15.7 AS tools
+FROM --platform=$BUILDPLATFORM registry.suse.com/bci/bci-base:16.0 AS tools
 RUN zypper --non-interactive refresh && \
     zypper --non-interactive --installroot /chroot install --no-recommends \
         make file sed grep util-linux
@@ -17,7 +17,7 @@ RUN zypper --non-interactive refresh && \
 # so that the UID it runs as (65534) resolves to a named user, as in other
 # BCI images. bci-nano does not define it and has no shell to add it, so
 # the files are prepared here.
-FROM --platform=$BUILDPLATFORM registry.suse.com/bci/bci-base:15.7 AS user-setup
+FROM --platform=$BUILDPLATFORM registry.suse.com/bci/bci-base:16.0 AS user-setup
 COPY --from=base /etc/group /final/etc/group
 RUN echo "nobody:x:65534:" >> /final/etc/group && \
     install -dv -m 0755 /final/var/lib/nobody
