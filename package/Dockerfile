@@ -1,3 +1,8 @@
+# check=skip=InvalidDefaultArgInFrom
+# Go builder image. Passed in by the Makefile from go.mod, so the toolchain
+# version is never hardcoded here.
+ARG GO_CONTAINER_IMAGE
+
 # Image that provides cross compilation tooling.
 FROM --platform=$BUILDPLATFORM rancher/mirrored-tonistiigi-xx:1.6.1 AS xx
 
@@ -26,9 +31,9 @@ RUN echo "nobody:x:65534:" >> /final/etc/group && \
 RUN printf "root:x:0:0:root:/root:/usr/bin/false\nnobody:x:65534:65534:nobody:/var/lib/nobody:/usr/bin/false\n" > /final/etc/passwd
 
 # Builds with the Go compiler from the AppCo Go image, as recommended by
-# RFD 0070. Pinned to MAJOR.MINOR.PATCH, matching go.mod, so the toolchain
-# is deterministic and bumped by Renovate.
-FROM --platform=$BUILDPLATFORM registry.suse.com/rancher/appco-go:1.26.11 AS builder
+# RFD 0070. The version comes from go.mod, so the toolchain is deterministic
+# and bumped by Renovate there.
+FROM --platform=$BUILDPLATFORM ${GO_CONTAINER_IMAGE} AS builder
 
 COPY --from=tools /chroot /
 
