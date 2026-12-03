@@ -5,10 +5,10 @@
 image:
   operator:
     repository: rancher/compliance-operator
-    tag: v1.5.5
+    tag: v1.5.6-rc.1
   securityScan:
     repository: rancher/security-scan
-    tag: v0.10.5-rc.1
+    tag: v0.10.6-rc.1
 
 resources: {}
   # We usually recommend not to specify default resources and to leave this as a conscious
