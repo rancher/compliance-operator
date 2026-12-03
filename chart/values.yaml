@@ -5,7 +5,7 @@
 image:
   operator:
     repository: rancher/compliance-operator
-    tag: v1.5.5-rc.1
+    tag: v1.5.5
   securityScan:
     repository: rancher/security-scan
     tag: v0.10.5-rc.1
@@ -45,7 +45,7 @@ global:
     imagePullSecrets: []
   kubectl:
     repository: rancher/kuberlr-kubectl
-    tag: v8.2.2
+    tag: v8.2.3
 
 alerts:
   enabled: false
