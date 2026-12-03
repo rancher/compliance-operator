@@ -223,8 +223,8 @@ github.com/rancher/kubernetes-provider-detector v0.1.5 h1:hWRAsWuJOemzGjz/XrbTlM
 github.com/rancher/kubernetes-provider-detector v0.1.5/go.mod h1:ypuJS7kP7rUiAn330xG46mj+Nhvym05GM8NqMVekpH0=
 github.com/rancher/lasso v0.2.10 h1:8yz31RMjSDQkg0K4+2EuaO+FGorbNDgWDfdCVTNzElk=
 github.com/rancher/lasso v0.2.10/go.mod h1:O/+Qi1B0rDFsDuIbPecaUzvAdKNUFg9eZZFAuegnTh0=
-github.com/rancher/security-scan v0.11.0 h1:oycGwXhg7H4RKFpY+MVY00KjAWbY3ha1IF4HekrIBys=
-github.com/rancher/security-scan v0.11.0/go.mod h1:8zHdXroxg3kV4hb/9wl8kp4EeFOCMfzKut0yhLzdwGE=
+github.com/rancher/security-scan v0.11.1-rc.1 h1:kOKkWJ60ki+XaaFcocQKenGUpferbpaopWUWYqI2fEQ=
+github.com/rancher/security-scan v0.11.1-rc.1/go.mod h1:pCNwsFZUiIN0krxdz/EA+IPHI6+JiWVSlsJ6EgYoex8=
 github.com/rancher/wrangler/v3 v3.8.0 h1:t+tE6dquqD4VIc9PEm6SZMAt5VTuCqUyWWEWL2PzCO0=
 github.com/rancher/wrangler/v3 v3.8.0/go.mod h1:Q3uCyt5yvT99SeNbksrSwxlWn8P4lu4WHenWQDzUa9E=
 github.com/robfig/cron v1.2.0 h1:ZjScXvvxeQ63Dbyxy76Fj3AT3Ut0aKsyd2/tl3DTMuQ=
