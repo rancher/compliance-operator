@@ -4,15 +4,6 @@ FROM --platform=$BUILDPLATFORM rancher/mirrored-tonistiigi-xx:1.6.1 AS xx
 # Minimal BCI base image, as recommended by RFD 0070.
 FROM registry.suse.com/bci/bci-nano:16.0 AS base
 
-# The AppCo Go image has no package manager, so the extra tools needed by
-# the build (make) and by xx (file, flock, sed, grep) are installed from BCI
-# base.
-# Its SLE version must match the one AppCo Go is based on.
-FROM --platform=$BUILDPLATFORM registry.suse.com/bci/bci-base:16.0 AS tools
-RUN zypper --non-interactive refresh && \
-    zypper --non-interactive --installroot /chroot install --no-recommends \
-        make file sed grep util-linux
-
 # Besides the binary, the final image only adds a nobody user/group entry,
 # so that the UID it runs as (65534) resolves to a named user, as in other
 # BCI images. bci-nano does not define it and has no shell to add it, so
@@ -25,12 +16,22 @@ RUN echo "nobody:x:65534:" >> /final/etc/group && \
 # Differs from BCI, by removing /bin/bash from root:
 RUN printf "root:x:0:0:root:/root:/usr/bin/false\nnobody:x:65534:65534:nobody:/var/lib/nobody:/usr/bin/false\n" > /final/etc/passwd
 
-# Builds with the Go compiler from the AppCo Go image, as recommended by
-# RFD 0070. Pinned to MAJOR.MINOR.PATCH, matching go.mod, so the toolchain
-# is deterministic and bumped by Renovate.
-FROM --platform=$BUILDPLATFORM registry.suse.com/rancher/appco-go:1.27.4 AS builder
+# Go toolchain from the AppCo Go image, as recommended by RFD 0070. Pinned to
+# MAJOR.MINOR.PATCH, matching go.mod, so the toolchain is deterministic and
+# bumped by Renovate. The go binary is static, so it runs on any base.
+FROM --platform=$BUILDPLATFORM registry.suse.com/rancher/appco-go:1.27.4 AS go
 
-COPY --from=tools /chroot /
+# The AppCo Go image has no package manager, so the build runs on BCI base,
+# which provides the extra tools needed by the build (make) and by xx (file,
+# flock, sed, grep), with the Go toolchain copied from AppCo Go.
+FROM --platform=$BUILDPLATFORM registry.suse.com/bci/bci-base:16.0 AS builder
+RUN zypper --non-interactive install --no-recommends \
+        make file sed grep util-linux && \
+    zypper clean -a
+COPY --from=go /usr/lib64/go/*/ /usr/local/go/
+ENV GOPATH=/go \
+    GOTOOLCHAIN=local \
+    PATH=/usr/local/go/bin:$PATH
 
 WORKDIR /src
 COPY go.sum \
