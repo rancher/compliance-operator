@@ -13,7 +13,7 @@ K3D_SUM_amd64 := 06d8f25bc3a971c4eb29e0ff08429b180402db0f4dec838c9eac427e296800a
 K3D_SUM_arm64 := 03cde5cf23e6e8e67de5a039ecf26e5b85aca82fba3e5d13dadf904cd218a250
 
 # renovate: datasource=github-releases packageName=kubernetes/kubernetes
-KUBECTL_VERSION = v1.35.10
+KUBECTL_VERSION = v1.35.11
 # renovate: datasource=github-releases packageName=kubernetes/kubernetes digestVersion=v1.35.10
 KUBECTL_SUM_amd64 := c49a28f1f4efc4d475ed05f47f2ce8e563bf7bef69ed77fe1b924ea6d83b6327
 # renovate: datasource=github-releases packageName=kubernetes/kubernetes digestVersion=v1.35.10
