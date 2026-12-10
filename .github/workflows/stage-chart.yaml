@@ -50,7 +50,7 @@ jobs:
         run: ./.github/workflows/scripts/prepare-charts.sh "$TAG" "$RUNNER_TEMP/charts"
 
       - name: Stage the charts and notify rancher/charts
-        uses: rancher/charts/.github/actions/ship-family-staged@5b6d8660b09f1eeef144c56d455d191e67ac405a # chart-owners
+        uses: rancher/charts/.github/actions/ship-family-staged@d716f3d4fc935a2d68a64b1304c55bf2493c5eb0 # chart-owners
         with:
           family: rancher-compliance
           chart-dirs: |
