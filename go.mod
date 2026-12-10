@@ -1,6 +1,6 @@
 module github.com/rancher/compliance-operator
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/blang/semver v3.5.1+incompatible
