@@ -1,6 +1,6 @@
 module github.com/rancher/compliance-operator
 
-go 1.26.11
+go 1.26.12
 
 replace golang.org/x/tools => golang.org/x/tools v0.37.0
 
@@ -11,7 +11,7 @@ require (
 	github.com/prometheus/client_golang v1.23.2
 	github.com/rancher/kubernetes-provider-detector v0.1.5
 	github.com/rancher/lasso v0.2.7
-	github.com/rancher/security-scan v0.8.13-rc.1
+	github.com/rancher/security-scan v0.8.13-rc.2
 	github.com/rancher/wrangler/v3 v3.5.1
 	github.com/robfig/cron v1.2.0
 	github.com/sirupsen/logrus v1.9.4
