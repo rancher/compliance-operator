@@ -20,8 +20,8 @@ KUBECTL_SUM_arm64 := ff749f4b78d9c4f1ec87307df9b50119ed819e2094aa9810cb9acffc328
 KUBECTL_SUM_amd64 := 65691ff77eb6fa44c908b77a1082c9f092c3b9733b5cefabec0d1104890e21a8
 
 # renovate-local: helm-amd64
-HELM_VERSION = v4.3.2
-# renovate-local: helm-amd64=v4.3.2
-HELM_CHECKSUM_amd64 := d1c0278d46beab79582d7e50f5b3dc206944ba8e577cde618513fd07daa53983
-# renovate-local: helm-arm64=v4.3.2
-HELM_CHECKSUM_arm64 := df31cb61680ef728f82c770e5280dd565617bee6b039d37e85c677288be4bbb0
+HELM_VERSION = v4.3.3
+# renovate-local: helm-amd64=v4.3.3
+HELM_CHECKSUM_amd64 := 6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656
+# renovate-local: helm-arm64=v4.3.3
+HELM_CHECKSUM_arm64 := 4df87b2eb63600185b960efb3eb16524e4cc50a0165555943639fae4ca462637
