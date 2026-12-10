@@ -1,6 +1,6 @@
 module github.com/rancher/compliance-operator
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/blang/semver v3.5.1+incompatible
@@ -9,7 +9,7 @@ require (
 	github.com/prometheus/client_golang v1.23.2
 	github.com/rancher/kubernetes-provider-detector v0.1.5
 	github.com/rancher/lasso v0.2.6
-	github.com/rancher/security-scan v0.9.9-rc.1
+	github.com/rancher/security-scan v0.9.9-rc.2
 	github.com/rancher/wrangler/v3 v3.5.0
 	github.com/robfig/cron v1.2.0
 	github.com/sirupsen/logrus v1.9.4
