@@ -42,7 +42,7 @@ global:
     clusterName: ""
   kubectl:
     repository: rancher/kuberlr-kubectl
-    tag: v5.2.3
+    tag: v5.2.4
 
 alerts:
   enabled: false
