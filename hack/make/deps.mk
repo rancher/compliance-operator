@@ -1,9 +1,9 @@
 # renovate: datasource=github-release-attachments depName=golangci/golangci-lint
-GOLANGCI_VERSION = v2.14.0
-# renovate: datasource=github-release-attachments depName=golangci/golangci-lint digestVersion=v2.14.0
-GOLANGCI_SUM_amd64 := ab90aeb7b066f92a33415b638a50fe5344bbb75a0d32ad30cc248d88f81032ab
-# renovate: datasource=github-release-attachments depName=golangci/golangci-lint digestVersion=v2.14.0
-GOLANGCI_SUM_arm64 := ee7ec5f3453d15ddf106fae5a4d6c71737712348a979d1fe9cd52ec7ea299bae
+GOLANGCI_VERSION = v2.16.0
+# renovate: datasource=github-release-attachments depName=golangci/golangci-lint digestVersion=v2.16.0
+GOLANGCI_SUM_amd64 := 9bb2f6f4a1d527a30f4dbf185efcb6435e86578f3bef62eb0a476467ca15e758
+# renovate: datasource=github-release-attachments depName=golangci/golangci-lint digestVersion=v2.16.0
+GOLANGCI_SUM_arm64 := 528fd13315d32c624407cbd1f8e0193cbb469c3911ff5c998fbc5a40091e1066
 
 # renovate: datasource=github-release-attachments depName=k3d-io/k3d
 K3D_VERSION = v5.9.0
