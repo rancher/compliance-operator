@@ -51,5 +51,6 @@ alerts:
   enabled: false
   severity: warning
   metricsPort: 8080
+  labels: {}
 
 debug:
