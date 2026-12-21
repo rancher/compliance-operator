@@ -5,6 +5,10 @@ kind: PodMonitor
 metadata:
   name: rancher-compliance-pod-monitor
   namespace: {{ template "app.namespace" . }}
+  {{- with .Values.alerts.labels }}
+  labels:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
 spec:
   selector:
     matchLabels:
