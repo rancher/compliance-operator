@@ -39,5 +39,5 @@ kube-bench runs industry standard benchmark tests for Kubernetes. Most of our su
 | CIS    | k3s-2.0             | k3s-cis-2.0         | ≥ k3s 1.34              |
 | CIS    | GKE 1.6.0           | gke-1.6.0           | GKE                     |
 | CIS    | AKS 1.7.0           | aks-1.7             | ≥ AKS 1.29              |
-| CIS    | EKS 1.5.0           | eks-1.5.0           | EKS                     |
+| CIS    | EKS 1.8.0           | eks-1.8.0           | ≥ EKS 1.32              |
 
